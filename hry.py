@@ -4,6 +4,7 @@ max_pocet_pokusu = 10
 delka_hadaneho_kodu = 5
 hadane_slovo = []
 hracovo_slovo = []
+bezi = True 
 
 
 def prevod_na_hexadec(cislo):
@@ -33,7 +34,7 @@ def prevod_na_hexadec(cislo):
 
 for i in range(delka_hadaneho_kodu):
     znak = random.randint(0, 15)
-    znak = prevod_na_hexadec(znak)
+    #znak = prevod_na_hexadec(znak)
     hadane_slovo.append(znak)
     
 print(hadane_slovo)
@@ -43,14 +44,14 @@ print(hadane_slovo)
 for i in range(delka_hadaneho_kodu):
     hracovo_slovo.append("-")
     
-print(hracovo_slovo)
 
-while hracovo_slovo != hadane_slovo:
+while bezi:
     spravne_cislo_na_spravne_pozici = 0
     spravne_cislo_na_spatne_pozici = 0
 
     
     #Vstup od hráče
+    print(hracovo_slovo)
     hrac_INPUT = input("Zadej cislo !!POZOR ČÍSLA JSOU HEXADECIMÁLNÍ A ČÍSLA ODDĚL MEZEROU!!")
     hrac_INPUT_seznam = hrac_INPUT.split()
     print(hrac_INPUT_seznam)
@@ -64,6 +65,9 @@ while hracovo_slovo != hadane_slovo:
             
     print(spravne_cislo_na_spravne_pozici)
     print(spravne_cislo_na_spatne_pozici)
+    
+    if spravne_cislo_na_spravne_pozici == len(hrac_INPUT_seznam):
+        bezi = False
 
 
 
