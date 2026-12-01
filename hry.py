@@ -5,7 +5,7 @@ delka_hadaneho_kodu = 5
 hadane_slovo = []
 hracovo_slovo = []
 bezi = True 
-
+pocet_pokusu = 0
 
 def prevod_na_hexadec(cislo):
     if cislo == 10:
@@ -45,7 +45,7 @@ for i in range(delka_hadaneho_kodu):
     hracovo_slovo.append("-")
     
 
-while bezi:
+while bezi and pocet_pokusu <= max_pocet_pokusu:
     spravne_cislo_na_spravne_pozici = 0
     spravne_cislo_na_spatne_pozici = 0
 
@@ -68,6 +68,9 @@ while bezi:
     
     if spravne_cislo_na_spravne_pozici == len(hrac_INPUT_seznam):
         bezi = False
+        
+    pocet_pokusu += 1
 
-
+if pocet_pokusu <= max_pocet_pokusu:
+    print("došli pokusy")
 
