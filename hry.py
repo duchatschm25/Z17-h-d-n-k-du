@@ -46,10 +46,24 @@ for i in range(delka_hadaneho_kodu):
 print(hracovo_slovo)
 
 while hracovo_slovo != hadane_slovo:
+    spravne_cislo_na_spravne_pozici = 0
+    spravne_cislo_na_spatne_pozici = 0
+
+    
+    #Vstup od hráče
     hrac_INPUT = input("Zadej cislo !!POZOR ČÍSLA JSOU HEXADECIMÁLNÍ A ČÍSLA ODDĚL MEZEROU!!")
     hrac_INPUT_seznam = hrac_INPUT.split()
     print(hrac_INPUT_seznam)
-
+    
+    for i, prvek in enumerate(hrac_INPUT_seznam):
+        if int(hrac_INPUT_seznam[i]) == hadane_slovo[i]:
+            spravne_cislo_na_spravne_pozici += 1
+            
+        if i in hadane_slovo:
+            spravne_cislo_na_spatne_pozici += 1
+            
+    print(spravne_cislo_na_spravne_pozici)
+    print(spravne_cislo_na_spatne_pozici)
 
 
 
