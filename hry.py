@@ -37,7 +37,7 @@ for i in range(delka_hadaneho_kodu):
     #znak = prevod_na_hexadec(znak)
     hadane_slovo.append(znak)
     
-print(hadane_slovo) #testovací print pro hru pridejte na začátek řádku #
+#print(hadane_slovo) #testovací print pro debug odeberte na začátek řádku #
 
 #----------priprava hracova slova----------
 
