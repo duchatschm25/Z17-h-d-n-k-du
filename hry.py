@@ -63,8 +63,8 @@ while bezi:
         if i in hadane_slovo:
             spravne_cislo_na_spatne_pozici += 1
             
-    print(spravne_cislo_na_spravne_pozici)
-    print(spravne_cislo_na_spatne_pozici)
+    print("červená " + str(spravne_cislo_na_spravne_pozici))
+    print("bílá " + str(spravne_cislo_na_spatne_pozici))
     
     if spravne_cislo_na_spravne_pozici == len(hrac_INPUT_seznam):
         bezi = False
