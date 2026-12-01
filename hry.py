@@ -13,4 +13,13 @@ for i in range(delka_hadaneho_kodu):
     hadane_slovo.append(znak)
     
 print(hadane_slovo)
+
+#----------priprava hracova slova----------
+
+for i in range(delka_hadaneho_kodu):
+    hracovo_slovo.append("-")
     
+print(hracovo_slovo)
+
+
+ 
