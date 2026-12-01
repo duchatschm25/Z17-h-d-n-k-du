@@ -52,9 +52,9 @@ while bezi and pocet_pokusu <= max_pocet_pokusu:
     
     #Vstup od hráče
     print(hracovo_slovo)
-    hrac_INPUT = input("Zadej cislo !!POZOR ČÍSLA JSOU HEXADECIMÁLNÍ A ČÍSLA ODDĚL MEZEROU!!")
+    hrac_INPUT = input("Zadej cislo !!POZOR ČÍSLA JSOU DECIMÁLNÍ A ČÍSLA ODDĚL MEZEROU!!")
     hrac_INPUT_seznam = hrac_INPUT.split()
-    print(hrac_INPUT_seznam)
+    #print(hrac_INPUT_seznam)
     
     for i, prvek in enumerate(hrac_INPUT_seznam):
         if int(hrac_INPUT_seznam[i]) == hadane_slovo[i]:
