@@ -44,3 +44,12 @@ for i in range(delka_hadaneho_kodu):
     hracovo_slovo.append("-")
     
 print(hracovo_slovo)
+
+while hracovo_slovo != hadane_slovo:
+    hrac_INPUT = input("Zadej cislo !!POZOR ČÍSLA JSOU HEXADECIMÁLNÍ A ČÍSLA ODDĚL MEZEROU!!")
+    hrac_INPUT_seznam = hrac_INPUT.split()
+    print(hrac_INPUT_seznam)
+
+
+
+
