@@ -1,4 +1,5 @@
 import random
+# pyinstaller --onefile muj_skript.py převod na exe
 
 max_pocet_pokusu = 10
 delka_hadaneho_kodu = 5
