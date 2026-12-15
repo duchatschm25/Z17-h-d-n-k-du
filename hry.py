@@ -57,12 +57,20 @@ while bezi and pocet_pokusu <= max_pocet_pokusu:
     hrac_INPUT_seznam = hrac_INPUT.split()
     #print(hrac_INPUT_seznam)
     
+
     for i, prvek in enumerate(hrac_INPUT_seznam):
-        if int(hrac_INPUT_seznam[i]) == hadane_slovo[i]:
-            spravne_cislo_na_spravne_pozici += 1
+        try:
             
-        if i in hadane_slovo:
-            spravne_cislo_na_spatne_pozici += 1
+            if int(hrac_INPUT_seznam[i]) == hadane_slovo[i]:
+                spravne_cislo_na_spravne_pozici += 1
+                
+            if i in hadane_slovo:
+                spravne_cislo_na_spatne_pozici += 1
+                
+        except:
+            print(hrac_INPUT_seznam[i] + " má špatný datový typ")
+            print("zkuste celé číslo")
+    
             
     print("červená (správně)" + str(spravne_cislo_na_spravne_pozici))
     print("bílá (na jiné pozici)" + str(spravne_cislo_na_spatne_pozici))
@@ -71,6 +79,7 @@ while bezi and pocet_pokusu <= max_pocet_pokusu:
         bezi = False
         
     pocet_pokusu += 1
+        
 
 if pocet_pokusu <= max_pocet_pokusu:
     print("došli pokusy")
